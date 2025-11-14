@@ -1,0 +1,14 @@
+<h1>Inicio</h1>
+
+<% if (user) { %>
+    <p><strong>Correo:</strong>
+        <%= user.email %>
+    </p>
+    <p><strong>UID:</strong>
+        <%= user.uid %>
+    </p>
+    <a href="/logout">Cerrar sesión</a>
+    <% } else { %>
+        <p>No hay usuario autenticado.</p>
+        <a href="/login">Ir al login</a>
+        <% } %>
